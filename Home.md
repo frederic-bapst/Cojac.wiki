@@ -68,6 +68,9 @@ is "called back" from Java library...).
 With COJAC you don't have to modify your source code or even recompile. All 
 the work is done at runtime, when your application gets instrumented on-the-fly. 
 
+This software is distributed under the "Apache License, v2.0", without any warranty.
+
+
 ## 1.2 - Launching an application with COJAC
 
 COJAC relies on the Java Agent mechanism; our tool is activated via the mere 
