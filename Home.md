@@ -609,3 +609,18 @@ every Math.* operations with the required precision in the BigDecimal model.
 
 <tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt>  The COJAC Team. 
 
+--------------------------------------------------
+### Acknowledgements 
+
+Many Computer Science students from HEIA-FR have been involved in some way in
+the COJAC project: 
+
+- Ruggiero Botteon and Diego Cavadini (for the very first pre-prototype)
+- Baptiste Wicht (the major contributor - many thanks!)
+- Maxime Reymond (for a nice Eclipse Plugin, now (temporarily?) discontinued)
+- Vincent Pasquier (for switching on the "Java agent" technology)
+- Luis Domingues (for improvements of Cojac-grind)
+- Romain Monnard (without whom the "wrapping" would still be an unimplemented cool idea)
+- Sylvain Julmy (for populating 4 richer number types)
+- Lucy Linder (for improving the whole and preparing the release on GitHub)
+
